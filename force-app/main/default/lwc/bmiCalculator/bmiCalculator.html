@@ -1,0 +1,46 @@
+<template>
+    <div class="app slds-p-around_large">
+        <div class="box">    
+            <h1>BMI Calculator</h1>    
+            <template if:true={result}>
+                <section>
+                    <h2>Your BMI value is:</h2>
+                    <div class="result-value">{bmiValue}</div>
+                    <h2>So you are:</h2>
+                    <div class="result-value">{result}</div>
+                    <button class="slds-button slds-button_neutral slds-button_stretch slds-var-m-bottom_large custom-button slds-var-m-top_large" 
+                    type="submit" onclick={recalculateHandler}>Re-Calculate BMI</button>
+                </section>
+            </template>
+            <template if:false={result}>
+                <form onsubmit={submitHandler}>
+                    <div class="slds-form-element slds-var-m-bottom_medium">
+                        <label class="slds-form-element__label slds-text-title_bold" for="text-input-height">Height(cms)</label>
+                        <div class="slds-form-element__control">
+                        <input id="text-input-height" placeholder="Enter your height" min="0" required type="number" name="height" value={height} class="slds-input" onchange={inputHandler} />
+                        </div>
+                    </div>
+                    <div class="slds-form-element slds-var-m-bottom_medium">
+                        <label class="slds-form-element__label slds-text-title_bold" for="text-input-weight">Weight(kgs)</label>
+                        <div class="slds-form-element__control">
+                        <input id="text-input-weight" placeholder="Enter your weight" min="0" required type="number" name="weight" value={weight}  class="slds-input" onchange={inputHandler} />
+                        </div>
+                    </div>
+                    <button class="slds-button slds-button_neutral slds-button_stretch slds-var-m-bottom_large custom-button" type="submit" >Calculate BMI</button>
+                </form>
+            </template>
+            <div class="info-wrapper">
+                <h2>What your BMI Means</h2>
+                <p class="slds-var-m-bottom_medium">Your BMI is a measure of body fat based on height and weight that applies to adult men and women.</p>
+                <h3 class="slds-text-color_error slds-text-heading_medium">Under 18.5</h3>
+                <p class="slds-var-m-bottom_medium">You are very underweight and possibly malnourished</p>
+                <h3 class="slds-text-color_success slds-text-heading_medium">Between 18.5 to 24.9</h3>
+                <p class="slds-var-m-bottom_medium">You are in the healthy weight range</p>
+                <h3 class="slds-text-color_error slds-text-heading_medium">Between 25 to 29.9</h3>
+                <p class="slds-var-m-bottom_medium">You are overweight</p>
+                <h3 class="slds-text-color_error slds-text-heading_medium">30 or above</h3>
+                <p class="slds-var-m-bottom_medium">You are obese</p>
+            </div>
+        </div>
+    </div>
+</template>

@@ -1,0 +1,23 @@
+:host(){
+  --dark-blue:#243356;
+  --white:#ffffff;
+  --yellow:#ffcd0a;
+  --light-blue:#00D9FE;
+  --size-16:16px;
+  --size-14:14px;
+}
+
+h2{
+  font-size: 48px;
+  text-align: center;
+  font-weight: 500;
+  color: var(--light-blue);
+  margin: 30px auto;
+}
+
+.custom-label{
+  color:var(--light-blue)
+}
+.custom-select{
+  color:var(--dark-blue)
+}
