@@ -1,0 +1,72 @@
+:host{
+  --dark-blue: #0b0d21;
+  --light-white:#fafafa;
+  --light-blue:#4f7df9;
+  --light-pink:#e91e63;
+  --dull-blue: #1d1e33;
+  --some-blue:#091f43;
+  --white: #fff;
+  --size-16:16px;
+  --size-14:14px;
+  --size-12:12px;
+}
+
+
+
+.app{
+    background: #091f43;
+    height:100vh;
+
+}
+
+.app-card{
+    background: var(--white);
+    max-width: 400px;
+    min-width: 375px;
+    border-radius: 8px;
+}
+
+.flex-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header{
+    font-size: 20px;
+    color: var(--some-blue);
+    padding: var(--size-16);
+    border-bottom: 1px solid #ccc;
+}
+h1{
+    font-size: 28px;
+    font-weight: 600;
+}
+
+input{
+    text-align: center;
+    padding: var(--size-16);
+    height: 55px;
+    outline: none;
+    font-size: 24px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+input::placeholder{
+    color: #bfbfbf;
+}
+
+.width100{
+    width: 100%;
+}
+
+button{
+    background: #ed2144;
+    height: 55px;
+    border: none;
+    outline: none;
+    font-size: 24px;
+    border-radius: 8px;
+    color: var(--white);
+}
