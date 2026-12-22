@@ -1,72 +1,99 @@
-:host{
-  --dark-blue: #0b0d21;
-  --light-white:#fafafa;
-  --light-blue:#4f7df9;
-  --light-pink:#e91e63;
-  --dull-blue: #1d1e33;
-  --some-blue:#091f43;
-  --white: #fff;
-  --size-16:16px;
-  --size-14:14px;
-  --size-12:12px;
-}
-
-
 
 .app{
-    background: #091f43;
-    height:100vh;
-
+  background: #091f43;
+  min-height: 100vh;
 }
-
 .app-card{
-    background: var(--white);
-    max-width: 400px;
-    min-width: 375px;
-    border-radius: 8px;
+  background: #ffffff;
+  max-width: 400px;
+  min-width: 375px;
+  border-radius: 8px;
 }
-
 .flex-center{
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 header{
-    font-size: 20px;
-    color: var(--some-blue);
-    padding: var(--size-16);
-    border-bottom: 1px solid #ccc;
-}
-h1{
-    font-size: 28px;
-    font-weight: 600;
+  color: #091f43;
+  padding: 16px;
+  border-bottom: 1px solid #ccc;
+  font-size: 28px;
+  font-weight: 500;
 }
 
-input{
-    text-align: center;
-    padding: var(--size-16);
-    height: 55px;
-    outline: none;
-    font-size: 24px;
-    border-radius: 8px;
-    border: 1px solid #ccc;
+input {
+  text-align: center;
+  padding: 16px;
+  height: 55px;
+  outline: none;
+  font-size: 24px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
 }
-
 input::placeholder{
-    color: #bfbfbf;
+  color:#bfbfbf;
 }
-
 .width100{
-    width: 100%;
+  width: 100%;
 }
-
 button{
-    background: #ed2144;
-    height: 55px;
-    border: none;
-    outline: none;
-    font-size: 24px;
-    border-radius: 8px;
-    color: var(--white);
+  width: 100%;
+  background: #ed2144;
+  height: 55px;
+  border: none;
+  outline: none;
+  font-size: 24px;
+  border-radius: 8px;
+  color: white;
+}
+.success-msg{
+  color: #155724;
+    background: #d4edda;
+    border-radius: 5px;
+    padding: 12px;
+    margin: 12px;
+}
+.error-msg{
+  color: #721c24;
+  background: #f8d7da;
+  border-radius: 5px;
+  padding: 12px;
+  margin: 12px;
+}
+.text-center{
+  text-align: center;
+}
+.temperature{
+  font-size: 60px;
+    font-weight: 700;
+    line-height: normal;
+    padding-top: 24px;
+}
+.description, .location{
+  font-size: 24px;
+  line-height: 32px;
+  padding-top: 20px;
+}
+footer{
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  border-top: 1px solid #ccc;
+}
+.feels_like{
+  width: 100%;
+    padding: 16px;
+}
+.humidity{
+  border-left: 1px solid #ccc;
+  width: 100%;
+  padding: 16px;
+}
+.weatherImg{
+  max-width: 125px;
+}
+.cursor{
+  cursor: pointer;
 }
