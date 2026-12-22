@@ -1,5 +1,4 @@
 import { LightningElement } from 'lwc';
-// const API_KEY = '55cdfffd9a49dd7e0ceb696883c45f26e3'
 
 import WEATHER_ICONS from '@salesforce/resourceUrl/weatherAppIcons'
 import getWeatherDetails from '@salesforce/apex/weatherAppController.getWeatherDetails'
@@ -30,7 +29,7 @@ export default class WeatherApp extends LightningElement {
     return this.isError ? 'error-msg':'success-msg'
   }
   searchHandler(event){
-    this.cityName = event.target.value
+    this.cityName = event.target.value.trim();
   }
 
   submitHandler(event){
@@ -41,7 +40,6 @@ export default class WeatherApp extends LightningElement {
   fetchData(){
     this.isError = false
     this.loadingText = 'Fetching weather details...'
-    console.log("cityName", this.cityName)
     getWeatherDetails({input:this.cityName}).then(result=>{
       this.weatherDetails(JSON.parse(result))
     }).catch((error)=>{
@@ -50,17 +48,7 @@ export default class WeatherApp extends LightningElement {
       this.loadingText = "Something went wrong"
       this.isError = true
     })
-    //Below is client side calling
-   
-    /*const URL = `https://api.openweathermap.org/data/2.5/weather?q=${this.cityName}&units=metric&appid=${API_KEY}`
-    fetch(URL).then(res=>res.json()).then(result=>{
-        console.log(JSON.stringify(result))
-        this.weatherDetails(result)
-    }).catch((error)=>{
-      console.error(error)
-      this.loadingText = "Something went wrong"
-      this.isError = true
-    })*/
+
   }
 
   weatherDetails(info){
